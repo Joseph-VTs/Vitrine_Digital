@@ -1,0 +1,198 @@
+/* Google Font CDN Link */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Ubuntu:wght@400;500;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    scroll-behavior: smooth;
+}
+
+:root{
+    /* Alterar Cores entres Seções */
+    --Cor-Principal-1: #FFF;
+    --Cor-Principal-2: #F0F8FF;
+    
+    /* Textp */
+    --Cor-Texto: #0E2431;
+    --Font-Poppins: 'Poppins', sans-serif;
+    --Font-Ubuntu: 'Ubuntu', sans-serif;
+    
+    /* Detalhes */
+    --Cor-Detalhes-1: #4070F4;
+    --Cor-Detalhes-2: #6E93F7;
+
+    --Sombra-Itens: #F1F1F1;
+
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #6e93f7;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #4070f4;
+}
+
+section .Conteudo{
+    padding: 30px 0;
+    margin: 0 auto;
+    width: 80%;
+    font-family: var(--Font-Poppins);
+
+}
+main section:nth-child(2){
+    background-color: var(--Cor-Principal-1);
+}
+main section:nth-child(3){
+    background-color: var(--Cor-Principal-2);
+}
+main section:nth-child(4){
+    background-color: var(--Cor-Principal-1);
+}
+main section:nth-child(5){
+    background-color: var(--Cor-Principal-2);
+}
+
+.Scrool-Button a{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    color: var(--Cor-Principal-1);
+    background-color: var(--Cor-Detalhes-1);
+    padding: 7px 12px;
+    font-size: 18px;
+    
+}
+
+nav{
+    position: fixed;
+    width: 100%;
+    padding: 20px 0;
+    z-index: 998;
+    transition: all 0.3s ease;
+    font-size: var(--Font-Ubuntu);
+}
+.NavBar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    width: 90%;
+}
+.NavBar .Logo a{
+    font-weight: 500;
+    font-size: 35px;
+    color: var(--Cor-Detalhes-1);
+}
+.NavBar .Menu{
+    display: flex;
+    position: relative;
+}
+.NavBar .Menu li{
+    list-style: none;
+    margin: 0 20px;
+}
+.NavBar .Menu a{
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--Cor-Texto);
+    /* padding: 6px 0; */
+    transition: all 0.4s ease;
+
+    /* Temporário */
+    background-color: var(--Sombra-Itens);
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+.NavBar .Menu a:hover{
+    color: var(--Cor-Detalhes-1);
+}
+.NavBar .Media-Icons a{
+    color: var(--Cor-Detalhes-1);
+    font-size: 18px;
+    margin: 0 6px;
+}
+.NavBar .Menu-Btn{
+    opacity: 1;
+    pointer-events: auto;
+    color: var(--Cor-Detalhes-1);
+    font-weight: 900;
+    font-family: "Font Awesome 5 Free";
+}
+.NavBar .Menu-Btn, .NavBar .Menu .Cancel-Btn{
+    position: absolute;
+    right: 30px;
+    top: 20px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: none;
+}
+
+main .Section-Home{
+    height: 100vh;
+    width: 100%;
+    background: url(../IMGShadowCosta.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: var(--Font-Ubuntu);
+}
+
+main .Section-Home .Home-Content{
+    width: 90%;
+    height: 100%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+main .Section-Home .Home-Content .Text .Text-Um{
+    font-size: 25px;
+    color: var(--Cor-Texto);
+}
+main .Section-Home .Home-Content .Text .Text-Dois{
+    font-size: 75px;
+    font-weight: 600;
+    color: var(--Cor-Texto);
+    margin-left: -3px;
+}
+main .Section-Home .Home-Content .Text .Text-Tres{
+    font-size: 40px;
+    margin: 5px 0;
+    color: var(--Cor-Detalhes-1);
+}
+main .Section-Home .Home-Content .Text .Text-Quatro{
+    font-size: 23px;
+    margin: 5px 0;
+    color: var(--Cor-Texto);
+}
+main .Section-Home .Home-Content .Button button{
+    outline: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 25px;
+    font-weight: 400;
+    background-color: var(--Cor-Detalhes-1);
+    color: var(--Cor-Principal-1);
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.4s ease;
+}
+main .Section-Home .Home-Content .Button button:hover{
+    border-color: var(--Cor-Detalhes-1);
+    background-color: var(--Cor-Principal-1);
+    color: var(--Cor-Detalhes-1);
+}
