@@ -1,0 +1,168 @@
+@import url("https://fonts.googleapis.com/css?family=Montserrat:400,400i,700");
+
+body {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    background: #3a1c71;
+    /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right,
+            #ffaf7b,
+            #d76d77);
+    /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right,
+            #ffaf7b,
+            #d76d77);
+    /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+
+.mobile {
+    margin: 20px auto;
+    max-width: 320px;
+    min-height: 640px;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 45px;
+    box-shadow: 0 0 10px -5px rgba(0, 0, 0, 0.5);
+    font-family: "Montserrat", sans-serif;
+    background: #f9f9f9;
+    z-index: 1;
+
+    header {
+        padding: 30px 20px;
+        background: #ffafbd;
+        /* fallback for old browsers */
+        background: -webkit-linear-gradient(to bottom,
+                #ffc3a0,
+                #ffafbd);
+        /* Chrome 10-25, Safari 5.1-6 */
+        background: linear-gradient(to bottom,
+                #ffc3a0,
+                #ffafbd);
+        /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+        height: 200px;
+
+        .dance {
+            height: 400px;
+            position: absolute;
+            top: 55px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+    }
+
+    .search {
+        background: #f9f9f9;
+        padding: 0 20px;
+        position: relative;
+
+        &:before {
+            content: "";
+            position: absolute;
+            top: -40px;
+            height: 40px;
+            width: 100%;
+            left: 0;
+            background: inherit;
+            border-radius: 50px 50px 0 0;
+        }
+
+        .fake-input {
+            position: absolute;
+            left: 20px;
+            right: 20px;
+            top: -65px;
+            border-radius: 22px;
+            padding: 0;
+            box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 6px, rgba(0, 0, 0, 0.12) 0px 1px 4px;
+            overflow: hidden;
+            display: flex;
+            align-content: stretch;
+            align-items: center;
+            flex-wrap: nowrap;
+            background: inherit;
+            flex-direction: row;
+
+            input {
+                font-size: 14px;
+                outline: none;
+                border: 0;
+                margin: 0;
+                flex: 1;
+                height: 45px;
+                padding: 0 24px;
+                line-height: 45px;
+            }
+
+            button {
+                width: 40px;
+                height: 40px;
+                margin-right: 4px;
+                flex: 0 40px;
+                border: 0;
+                text-align: center;
+                cursor: pointer;
+                background: #ffafbd;
+                outline: 0;
+                border-radius: 20px;
+                transition: ease all 0.3s;
+
+                &:hover {
+                    background: #ff728b;
+                }
+
+                svg {
+                    width: 24px;
+
+                    path {
+                        stroke: white;
+                    }
+                }
+            }
+        }
+
+        .result {
+            padding-top: 20px;
+            height: 330px;
+            overflow-y: auto;
+
+            &:empty {
+                background: url(https://weekendmarket.lk/assets/wm/image/no-result.png) no-repeat center;
+                background-size: contain;
+            }
+
+            .item {
+                display: flex;
+                margin: 10px 0;
+                flex: 0 100%;
+                align-items: center;
+
+                .detail {
+                    width: 160px;
+
+                    h4 {
+                        color: #333;
+                        font-weight: 600;
+                        margin-bottom: 5px;
+                        font-size: 14px;
+                        height: 29px;
+                        overflow: hidden;
+                    }
+
+                    p {
+                        font-size: 12px;
+                        color: #999;
+                        height: 25px;
+                        overflow: hidden;
+                    }
+                }
+
+                img {
+                    margin-right: 10px;
+                    border-radius: 6px;
+                    width: 85px;
+                }
+            }
+        }
+    }
+}

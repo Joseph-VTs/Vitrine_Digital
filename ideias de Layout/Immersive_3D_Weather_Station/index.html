@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Oculus II | Kuwait</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+
+<body>
+
+    <div id="canvas-container"></div>
+    <div class="vignette"></div>
+
+    <div class="ui-layer">
+        <header>
+            <div class="location-tag">
+                <i data-lucide="map-pin" size="18"></i>
+                <div class="city-name">Salmiya, Kuwait</div>
+            </div>
+            <div class="live-badge">
+                <div class="status-dot"></div>
+                <span>LIVE FEED</span>
+            </div>
+        </header>
+
+        <section class="hero-section">
+            <div class="temperature" id="temp">--°</div>
+            <div class="condition-wrapper">
+                <i id="main-icon" data-lucide="loader-2" class="spin"></i>
+                <span id="condition">INITIALIZING</span>
+            </div>
+        </section>
+
+        <div class="dashboard" id="dashboard">
+            <div class="details-grid">
+                <div class="detail-item">
+                    <span class="detail-label"><i data-lucide="wind" size="14"></i> Wind</span>
+                    <span class="detail-value" id="wind">-- km/h</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label"><i data-lucide="droplets" size="14"></i> Humidity</span>
+                    <span class="detail-value" id="humidity">--%</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label"><i data-lucide="eye" size="14"></i> Visibility</span>
+                    <span class="detail-value" id="visibility">-- km</span>
+                </div>
+            </div>
+
+            <div class="separator"></div>
+
+            <div class="forecast-strip" id="forecast-strip">
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
